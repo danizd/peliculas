@@ -5561,6 +5561,24 @@
       "nota": 0,
       "fecha": "2026-11-30",
       "notificado": false
+    },
+    "trinity": {
+      "titulo": "Trinity",
+      "nota": 0,
+      "fecha": "2026-12-02",
+      "notificado": false
+    },
+    "un campo abierto": {
+      "titulo": "Un campo abierto",
+      "nota": 0,
+      "fecha": "2026-12-02",
+      "notificado": false
+    },
+    "colecta y alabanzas": {
+      "titulo": "Colecta y alabanzas",
+      "nota": 0,
+      "fecha": "2026-12-02",
+      "notificado": false
     }
   }
 }
