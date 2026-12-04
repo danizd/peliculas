@@ -5639,6 +5639,126 @@
       "nota": 0,
       "fecha": "2026-12-03",
       "notificado": false
+    },
+    "desposados": {
+      "titulo": "Desposados",
+      "nota": 0,
+      "fecha": "2026-12-04",
+      "notificado": false
+    },
+    "noche de paz 2": {
+      "titulo": "Noche de paz 2",
+      "nota": 0,
+      "fecha": "2026-12-04",
+      "notificado": false
+    },
+    "club kid": {
+      "titulo": "Club Kid",
+      "nota": 7.6,
+      "fecha": "2026-12-04",
+      "notificado": true
+    },
+    "burundanga": {
+      "titulo": "Burundanga",
+      "nota": 2.8,
+      "fecha": "2026-12-04",
+      "notificado": false
+    },
+    "fatherland": {
+      "titulo": "Fatherland",
+      "nota": 7.0,
+      "fecha": "2026-12-04",
+      "notificado": true
+    },
+    "trinidad": {
+      "titulo": "Trinidad",
+      "nota": 4.3,
+      "fecha": "2026-12-04",
+      "notificado": false
+    },
+    "momonsters la pelicula de navidad": {
+      "titulo": "Momonsters La película de Navidad",
+      "nota": 0,
+      "fecha": "2026-12-04",
+      "notificado": false
+    },
+    "primavera": {
+      "titulo": "Primavera",
+      "nota": 6.5,
+      "fecha": "2026-12-04",
+      "notificado": false
+    },
+    "ray gunn": {
+      "titulo": "Ray Gunn",
+      "nota": 0,
+      "fecha": "2026-12-04",
+      "notificado": false
+    },
+    "i want your sex": {
+      "titulo": "I Want Your Sex",
+      "nota": 5.4,
+      "fecha": "2026-12-04",
+      "notificado": false
+    },
+    "crawlers": {
+      "titulo": "Crawlers",
+      "nota": 5.3,
+      "fecha": "2026-12-04",
+      "notificado": false
+    },
+    "dune parte dos": {
+      "titulo": "Dune: Parte Dos",
+      "nota": 7.6,
+      "fecha": "2026-12-04",
+      "notificado": true
+    },
+    "forque el oficio de hacer cine": {
+      "titulo": "Forqué El oficio de hacer cine",
+      "nota": 6.5,
+      "fecha": "2026-12-04",
+      "notificado": false
+    },
+    "el blasco": {
+      "titulo": "El Blasco",
+      "nota": 0,
+      "fecha": "2026-12-04",
+      "notificado": false
+    },
+    "the gallerist": {
+      "titulo": "The Gallerist",
+      "nota": 0,
+      "fecha": "2026-12-04",
+      "notificado": false
+    },
+    "enmienda xiv": {
+      "titulo": "Enmienda XIV",
+      "nota": 0,
+      "fecha": "2026-12-04",
+      "notificado": false
+    },
+    "quien mato a la viuda del banquero": {
+      "titulo": "¿Quién mató a la viuda del banquero?",
+      "nota": 0,
+      "fecha": "2026-12-04",
+      "notificado": false
+    },
+    "el recodo del rio": {
+      "titulo": "El recodo del río",
+      "nota": 0,
+      "fecha": "2026-12-04",
+      "notificado": false
+    },
+    "todo el amor que guardamos": {
+      "titulo": "Todo el amor que guardamos",
+      "nota": 0,
+      "fecha": "2026-12-04",
+      "notificado": false
+    },
+    "amada mia la esencia del deseo": {
+      "titulo": "Amada mía: La esencia del deseo",
+      "nota": 0,
+      "fecha": "2026-12-04",
+      "notificado": false
     }
   }
 }
