@@ -5795,6 +5795,24 @@
       "nota": 0,
       "fecha": "2026-12-08",
       "notificado": false
+    },
+    "motin": {
+      "titulo": "Motín",
+      "nota": 0,
+      "fecha": "2026-12-09",
+      "notificado": false
+    },
+    "ciberestafadores": {
+      "titulo": "Ciberestafadores",
+      "nota": 0,
+      "fecha": "2026-12-09",
+      "notificado": false
+    },
+    "vitoria": {
+      "titulo": "Vitória",
+      "nota": 6.5,
+      "fecha": "2026-12-09",
+      "notificado": false
     }
   }
 }
