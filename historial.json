@@ -5813,6 +5813,126 @@
       "nota": 6.5,
       "fecha": "2026-12-09",
       "notificado": false
+    },
+    "charlie el superperro": {
+      "titulo": "Charlie, el superperro",
+      "nota": 0,
+      "fecha": "2026-12-11",
+      "notificado": false
+    },
+    "guru": {
+      "titulo": "Gurú",
+      "nota": 6.0,
+      "fecha": "2026-12-11",
+      "notificado": false
+    },
+    "dos dos": {
+      "titulo": "Dos + Dos",
+      "nota": 0,
+      "fecha": "2026-12-11",
+      "notificado": false
+    },
+    "cartas de estado": {
+      "titulo": "Cartas de Estado",
+      "nota": 6.9,
+      "fecha": "2026-12-11",
+      "notificado": false
+    },
+    "we are aliens": {
+      "titulo": "We Are Aliens",
+      "nota": 7.3,
+      "fecha": "2026-12-11",
+      "notificado": true
+    },
+    "jasmine jambo": {
+      "titulo": "Jasmine & Jambo",
+      "nota": 0,
+      "fecha": "2026-12-11",
+      "notificado": false
+    },
+    "the holiday": {
+      "titulo": "The Holiday",
+      "nota": 6.0,
+      "fecha": "2026-12-11",
+      "notificado": false
+    },
+    "lejos de los arboles": {
+      "titulo": "Lejos de los árboles",
+      "nota": 6.0,
+      "fecha": "2026-12-11",
+      "notificado": false
+    },
+    "salen las lobas": {
+      "titulo": "Salen las lobas",
+      "nota": 6.8,
+      "fecha": "2026-12-11",
+      "notificado": false
+    },
+    "hansel y gretel mision bella durmiente": {
+      "titulo": "Hansel y Gretel: Misión Bella Durmiente",
+      "nota": 0,
+      "fecha": "2026-12-11",
+      "notificado": false
+    },
+    "el dia que ella volvio": {
+      "titulo": "El día que ella volvió",
+      "nota": 6.6,
+      "fecha": "2026-12-11",
+      "notificado": false
+    },
+    "kiro": {
+      "titulo": "Kiro",
+      "nota": 0,
+      "fecha": "2026-12-11",
+      "notificado": false
+    },
+    "bajo un fuego": {
+      "titulo": "Bajo un fuego",
+      "nota": 0,
+      "fecha": "2026-12-11",
+      "notificado": false
+    },
+    "censurada": {
+      "titulo": "Censurada",
+      "nota": 0,
+      "fecha": "2026-12-11",
+      "notificado": false
+    },
+    "meditar": {
+      "titulo": "Meditar",
+      "nota": 0,
+      "fecha": "2026-12-11",
+      "notificado": false
+    },
+    "el asesinato de jonbenet ramsey": {
+      "titulo": "El asesinato de JonBenét Ramsey",
+      "nota": 0,
+      "fecha": "2026-12-11",
+      "notificado": false
+    },
+    "permafrost": {
+      "titulo": "Permafrost",
+      "nota": 0,
+      "fecha": "2026-12-11",
+      "notificado": false
+    },
+    "lo terrenal": {
+      "titulo": "Lo terrenal",
+      "nota": 0,
+      "fecha": "2026-12-11",
+      "notificado": false
+    },
+    "yolanthe": {
+      "titulo": "Yolanthe",
+      "nota": 0,
+      "fecha": "2026-12-11",
+      "notificado": false
+    },
+    "volver a florecer": {
+      "titulo": "Volver a florecer",
+      "nota": 4.8,
+      "fecha": "2026-12-11",
+      "notificado": false
     }
   }
 }
