@@ -5933,6 +5933,54 @@
       "nota": 4.8,
       "fecha": "2026-12-11",
       "notificado": false
+    },
+    "en nombre de otro": {
+      "titulo": "En nombre de otro",
+      "nota": 6.7,
+      "fecha": "2026-12-12",
+      "notificado": false
+    },
+    "un mal dia": {
+      "titulo": "Un mal día",
+      "nota": 5.3,
+      "fecha": "2026-12-12",
+      "notificado": false
+    },
+    "viene y": {
+      "titulo": "Viene y",
+      "nota": 6.6,
+      "fecha": "2026-12-12",
+      "notificado": false
+    },
+    "jean michel basquiat": {
+      "titulo": "Jean Michel Basquiat",
+      "nota": 0,
+      "fecha": "2026-12-12",
+      "notificado": false
+    },
+    "a paso lento e intenso": {
+      "titulo": "A paso lento e intenso",
+      "nota": 0,
+      "fecha": "2026-12-12",
+      "notificado": false
+    },
+    "prahaar la historia no contada de ujjwal nikam": {
+      "titulo": "Prahaar: La historia no contada de Ujjwal Nikam",
+      "nota": 0,
+      "fecha": "2026-12-12",
+      "notificado": false
+    },
+    "rastro oculto": {
+      "titulo": "Rastro oculto",
+      "nota": 0,
+      "fecha": "2026-12-12",
+      "notificado": false
+    },
+    "mi hijo el ladron": {
+      "titulo": "Mi hijo, el ladrón",
+      "nota": 0,
+      "fecha": "2026-12-12",
+      "notificado": false
     }
   }
 }
