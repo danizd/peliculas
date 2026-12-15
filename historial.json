@@ -5981,6 +5981,12 @@
       "nota": 0,
       "fecha": "2026-12-12",
       "notificado": false
+    },
+    "virtuosas": {
+      "titulo": "Virtuosas",
+      "nota": 3.6,
+      "fecha": "2026-12-15",
+      "notificado": false
     }
   }
 }
