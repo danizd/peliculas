@@ -6005,6 +6005,30 @@
       "nota": 0,
       "fecha": "2026-12-16",
       "notificado": false
+    },
+    "dulce destino": {
+      "titulo": "Dulce destino",
+      "nota": 0,
+      "fecha": "2026-12-16",
+      "notificado": false
+    },
+    "la jaula": {
+      "titulo": "La jaula",
+      "nota": 5.6,
+      "fecha": "2026-12-16",
+      "notificado": false
+    },
+    "un affaire mortal la historia de pamela smart": {
+      "titulo": "Un affaire mortal: La historia de Pamela Smart",
+      "nota": 0,
+      "fecha": "2026-12-16",
+      "notificado": false
+    },
+    "los devotos": {
+      "titulo": "Los devotos",
+      "nota": 0,
+      "fecha": "2026-12-16",
+      "notificado": false
     }
   }
 }
