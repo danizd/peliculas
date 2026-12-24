@@ -6161,6 +6161,42 @@
       "nota": 0,
       "fecha": "2026-12-22",
       "notificado": false
+    },
+    "emily en paris": {
+      "titulo": "Emily en París",
+      "nota": 5.3,
+      "fecha": "2026-12-24",
+      "notificado": false
+    },
+    "gabriel iglesias lone star fluffy": {
+      "titulo": "Gabriel Iglesias: Lone Star Fluffy",
+      "nota": 0,
+      "fecha": "2026-12-24",
+      "notificado": false
+    },
+    "un partido aparte": {
+      "titulo": "Un partido aparte",
+      "nota": 0,
+      "fecha": "2026-12-24",
+      "notificado": false
+    },
+    "hail mary": {
+      "titulo": "Hail Mary",
+      "nota": 0,
+      "fecha": "2026-12-24",
+      "notificado": false
+    },
+    "primer amor segunda vez": {
+      "titulo": "Primer amor, segunda vez",
+      "nota": 0,
+      "fecha": "2026-12-24",
+      "notificado": false
+    },
+    "la venganza": {
+      "titulo": "La venganza",
+      "nota": 0,
+      "fecha": "2026-12-24",
+      "notificado": false
     }
   }
 }
