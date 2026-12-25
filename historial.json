@@ -6197,6 +6197,90 @@
       "nota": 0,
       "fecha": "2026-12-24",
       "notificado": false
+    },
+    "jumanji mundo abierto": {
+      "titulo": "Jumanji: Mundo abierto",
+      "nota": 0,
+      "fecha": "2026-12-25",
+      "notificado": false
+    },
+    "puedes verlo todo": {
+      "titulo": "Puedes verlo todo",
+      "nota": 7.8,
+      "fecha": "2026-12-25",
+      "notificado": true
+    },
+    "ano cero el nacimiento de cristo": {
+      "titulo": "Año cero: El nacimiento de Cristo",
+      "nota": 6.3,
+      "fecha": "2026-12-25",
+      "notificado": false
+    },
+    "sucedera esta noche": {
+      "titulo": "Sucederá esta noche",
+      "nota": 6.2,
+      "fecha": "2026-12-25",
+      "notificado": false
+    },
+    "detective conan el caso especial numero 30": {
+      "titulo": "Detective Conan: El caso especial número 30",
+      "nota": 0,
+      "fecha": "2026-12-25",
+      "notificado": false
+    },
+    "carol": {
+      "titulo": "Carol",
+      "nota": 7.0,
+      "fecha": "2026-12-25",
+      "notificado": true
+    },
+    "oca": {
+      "titulo": "Oca",
+      "nota": 0,
+      "fecha": "2026-12-25",
+      "notificado": false
+    },
+    "misiones cruzadas 2": {
+      "titulo": "Misiones cruzadas 2",
+      "nota": 0,
+      "fecha": "2026-12-25",
+      "notificado": false
+    },
+    "grotesqqque": {
+      "titulo": "Grotesqqque",
+      "nota": 0,
+      "fecha": "2026-12-25",
+      "notificado": false
+    },
+    "nocturno noche grotesca": {
+      "titulo": "Nocturno: Noche grotesca",
+      "nota": 0,
+      "fecha": "2026-12-25",
+      "notificado": false
+    },
+    "aliens": {
+      "titulo": "ÁLIENS",
+      "nota": 0,
+      "fecha": "2026-12-25",
+      "notificado": false
+    },
+    "yoroshikugirl": {
+      "titulo": "Yoroshiku★Girl",
+      "nota": 0,
+      "fecha": "2026-12-25",
+      "notificado": false
+    },
+    "una estrella en el cielo": {
+      "titulo": "Una estrella en el cielo",
+      "nota": 0,
+      "fecha": "2026-12-25",
+      "notificado": false
+    },
+    "cosmic samson": {
+      "titulo": "Cosmic Samson",
+      "nota": 0,
+      "fecha": "2026-12-25",
+      "notificado": false
     }
   }
 }
