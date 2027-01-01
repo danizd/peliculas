@@ -6305,6 +6305,84 @@
       "nota": 0,
       "fecha": "2026-12-30",
       "notificado": false
+    },
+    "angry birds 3 la pelicula": {
+      "titulo": "Angry Birds 3: La película",
+      "nota": 5.6,
+      "fecha": "2027-01-01",
+      "notificado": false
+    },
+    "perfectos conocidos": {
+      "titulo": "Perfectos conocidos",
+      "nota": 0,
+      "fecha": "2027-01-01",
+      "notificado": false
+    },
+    "vaya tropa": {
+      "titulo": "Vaya tropa",
+      "nota": 0,
+      "fecha": "2027-01-01",
+      "notificado": false
+    },
+    "ink el escandalo es noticia": {
+      "titulo": "Ink El escándalo es noticia",
+      "nota": 6.5,
+      "fecha": "2027-01-01",
+      "notificado": false
+    },
+    "cobarde": {
+      "titulo": "Cobarde",
+      "nota": 7.1,
+      "fecha": "2027-01-01",
+      "notificado": true
+    },
+    "el mar": {
+      "titulo": "El mar",
+      "nota": 0,
+      "fecha": "2027-01-01",
+      "notificado": false
+    },
+    "frankenstein": {
+      "titulo": "Frankenstein",
+      "nota": 6.8,
+      "fecha": "2027-01-01",
+      "notificado": false
+    },
+    "el gemelo": {
+      "titulo": "El gemelo",
+      "nota": 0,
+      "fecha": "2027-01-01",
+      "notificado": false
+    },
+    "animal": {
+      "titulo": "Animal",
+      "nota": 6.3,
+      "fecha": "2027-01-01",
+      "notificado": false
+    },
+    "como perderlo todo": {
+      "titulo": "Cómo perderlo todo",
+      "nota": 0,
+      "fecha": "2027-01-01",
+      "notificado": false
+    },
+    "hasan vs ronny": {
+      "titulo": "Hasan vs Ronny",
+      "nota": 0,
+      "fecha": "2027-01-01",
+      "notificado": false
+    },
+    "alias rukmini": {
+      "titulo": "Alias Rukmini",
+      "nota": 0,
+      "fecha": "2027-01-01",
+      "notificado": false
+    },
+    "vivimos en nankin": {
+      "titulo": "Vivimos en Nankín",
+      "nota": 0,
+      "fecha": "2027-01-01",
+      "notificado": false
     }
   }
 }
